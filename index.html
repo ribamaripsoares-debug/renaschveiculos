@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+  <meta name="description" content="Vertical Fibra - Internet de alta velocidade em Londrina PR. Fibra óptica, suporte 24h, planos acessíveis. Assine já!">
+  <meta name="keywords" content="internet, fibra óptica, Londrina, provedor, Vertical Fibra, banda larga, ultra velocidade">
+  <meta name="author" content="Vertical Fibra">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Vertical Fibra - Internet Fibra Óptica em Londrina">
+  <meta property="og:description" content="Conecte-se com a melhor fibra óptica de Londrina. Planos imperdíveis e suporte dedicado.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://verticalfibra.com.br">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Vertical Fibra - Internet Fibra Óptica | Londrina PR</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    :root {
+      --primary: #0d6efd;
+      --primary-dark: #0b5ed7;
+      --accent: #00d4ff;
+      --dark: #0a0f1c;
+      --light-bg: #f8f9fc;
+      --text-muted: #6c757d;
+      --gradient-hero: linear-gradient(135deg, #001f3f 0%, #003366 50%, #0a0f1c 100%);
+      --gradient-card: linear-gradient(145deg, #ffffff 0%, #f0f4ff 100%);
+      --shadow-soft: 0 20px 45px rgba(0, 0, 0, 0.08);
+      --shadow-card: 0 12px 30px rgba(0, 35, 70, 0.12);
+      --border-radius: 1.2rem;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: #fff;
+      color: #1e293b;
+      overflow-x: hidden;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: rgba(10, 15, 28, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      padding: 0.8rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      transition: all 0.3s ease;
+    }
+    .navbar.scrolled {
+      background: rgba(10, 15, 28, 0.95);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.8rem;
+      letter-spacing: -0.5px;
+      color: #ffffff !important;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .navbar-brand i {
+      color: var(--accent);
+      font-size: 2rem;
+      filter: drop-shadow(0 0 8px rgba(0,212,255,0.5));
+    }
+    .navbar-nav .nav-link {
+      color: rgba(255,255,255,0.85) !important;
+      font-weight: 500;
+      margin: 0 0.2rem;
+      padding: 0.5rem 1rem !important;
+      border-radius: 2rem;
+      transition: all 0.2s;
+    }
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      color: #fff !important;
+      background: rgba(255,255,255,0.1);
+    }
+    .btn-whatsapp-nav {
+      background: #25d366;
+      color: #fff;
+      border-radius: 2rem;
+      padding: 0.5rem 1.4rem;
+      font-weight: 600;
+      border: none;
+      transition: 0.3s;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .btn-whatsapp-nav:hover {
+      background: #1ebc5a;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(37,211,102,0.4);
+    }
+
+    /* Hero */
+    .hero-section {
+      background: var(--gradient-hero);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-section::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1400&q=80') center/cover no-repeat;
+      opacity: 0.25;
+      mix-blend-mode: overlay;
+      z-index: 0;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .hero-badge {
+      background: rgba(0,212,255,0.15);
+      border: 1px solid rgba(0,212,255,0.3);
+      color: #b3f0ff;
+      padding: 0.5rem 1.4rem;
+      border-radius: 2rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      backdrop-filter: blur(10px);
+    }
+    .hero-title {
+      font-size: 3.5rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.2;
+      margin-bottom: 1.5rem;
+    }
+    .hero-title span {
+      background: linear-gradient(to right, #00d4ff, #5b9eff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-subtitle {
+      font-size: 1.25rem;
+      color: rgba(255,255,255,0.8);
+      margin-bottom: 2.5rem;
+      max-width: 600px;
+    }
+    .btn-hero-primary {
+      background: #0066ff;
+      border: none;
+      padding: 0.9rem 2.5rem;
+      font-weight: 700;
+      border-radius: 3rem;
+      color: #fff;
+      font-size: 1.1rem;
+      transition: all 0.3s;
+      box-shadow: 0 10px 25px rgba(0,102,255,0.4);
+    }
+    .btn-hero-primary:hover {
+      background: #0052cc;
+      transform: translateY(-3px);
+      box-shadow: 0 18px 35px rgba(0,102,255,0.55);
+    }
+    .btn-hero-outline {
+      background: transparent;
+      border: 2px solid rgba(255,255,255,0.5);
+      color: #fff;
+      padding: 0.9rem 2.5rem;
+      font-weight: 600;
+      border-radius: 3rem;
+      font-size: 1.1rem;
+      transition: all 0.3s;
+    }
+    .btn-hero-outline:hover {
+      background: rgba(255,255,255,0.08);
+      border-color: #fff;
+    }
+    .hero-image-wrapper {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      justify-content: center;
+    }
+    .hero-image-wrapper img {
+      max-width: 100%;
+      border-radius: 2rem;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    /* Seção Vantagens */
+    .section-title {
+      font-weight: 800;
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      color: #0a0f1c;
+    }
+    .section-title span {
+      color: #0066ff;
+    }
+    .vantagem-card {
+      background: #fff;
+      border-radius: var(--border-radius);
+      padding: 2.5rem 2rem;
+      box-shadow: var(--shadow-card);
+      transition: all 0.4s ease;
+      border: 1px solid rgba(0,0,0,0.03);
+      height: 100%;
+      text-align: center;
+    }
+    .vantagem-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 30px 50px rgba(0, 60, 150, 0.15);
+    }
+    .vantagem-icon {
+      font-size: 3.2rem;
+      color: #0066ff;
+      margin-bottom: 1.5rem;
+      display: block;
+    }
+    .vantagem-card h5 {
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    /* Sobre */
+    .sobre-section {
+      background: #f8f9fc;
+    }
+
+    /* Contato */
+    .contato-card {
+      background: #0a0f1c;
+      color: #fff;
+      border-radius: 2rem;
+      padding: 2.5rem;
+      height: 100%;
+    }
+    .contato-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1.8rem;
+    }
+    .contato-item i {
+      font-size: 1.5rem;
+      color: #00d4ff;
+      margin-top: 0.2rem;
+    }
+    .btn-whatsapp-large {
+      background: #25d366;
+      color: #fff;
+      font-weight: 700;
+      padding: 1rem 2.2rem;
+      border-radius: 3rem;
+      font-size: 1.2rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      transition: all 0.3s;
+      border: none;
+    }
+    .btn-whatsapp-large:hover {
+      background: #1ebc5a;
+      transform: scale(1.05);
+      box-shadow: 0 15px 30px rgba(37,211,102,0.45);
+    }
+    footer {
+      background: #0a0f1c;
+      color: #adb5bd;
+      padding: 3rem 0 2rem;
+      font-size: 0.95rem;
+    }
+    footer a {
+      color: #adb5bd;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    footer a:hover {
+      color: #00d4ff;
+    }
+    .footer-logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    @media (max-width: 768px) {
+      .hero-title { font-size: 2.4rem; }
+    }
+  </style>
+</head>
+<body id="top">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <i class="fas fa-broadcast-tower"></i> Vertical<span style="color:#00d4ff;">Fibra</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+            style="border-color: rgba(255,255,255,0.3);">
+      <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMain">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" href="#home">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#vantagens">Vantagens</a></li>
+        <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+          <a href="https://wa.me/554337712726?text=Olá%20Vertical%20Fibra%2C%20quero%20saber%20mais%20sobre%20os%20planos!" 
+             target="_blank" class="btn btn-whatsapp-nav">
+            <i class="fab fa-whatsapp"></i> (43) 3771-2726
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero-section" id="home">
+  <div class="container hero-content">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <div class="hero-badge"><i class="fas fa-wifi me-2"></i> Fibra óptica de verdade</div>
+        <h1 class="hero-title">Internet que <span>acelera</span> sua vida</h1>
+        <p class="hero-subtitle">Ultra velocidade com fibra óptica em Londrina. Conexão estável, suporte humano e o melhor custo-benefício da região.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="https://wa.me/554337712726?text=Quero%20assinar%20a%20Vertical%20Fibra!" target="_blank" class="btn btn-hero-primary">
+            <i class="fas fa-paper-plane me-2"></i> Assinar agora
+          </a>
+          <a href="#vantagens" class="btn btn-hero-outline">
+            <i class="fas fa-arrow-down me-2"></i> Ver planos
+          </a>
+        </div>
+        <div class="mt-4 text-white-50 small">
+          <i class="fas fa-shield-alt me-1"></i> Instalação grátis • Sem fidelidade • Suporte 24h
+        </div>
+      </div>
+      <div class="col-lg-5 hero-image-wrapper">
+        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f2?w=600&q=80" 
+             alt="Tecnologia fibra óptica" class="img-fluid"
+             style="border-radius: 2rem;" onerror="this.style.display='none'">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Vantagens -->
+<section id="vantagens" class="py-5 bg-white">
+  <div class="container py-5">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Por que escolher a <span>Vertical Fibra</span>?</h2>
+      <p class="text-muted lead">Tecnologia de ponta com atendimento que faz a diferença</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="vantagem-card">
+          <i class="fas fa-tachometer-alt vantagem-icon"></i>
+          <h5>Velocidade Real</h5>
+          <p class="text-muted">Conexão simétrica com upload e download de alta performance, ideal para streaming, games e home office.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="vantagem-card">
+          <i class="fas fa-headset vantagem-icon"></i>
+          <h5>Suporte 24h</h5>
+          <p class="text-muted">Equipe técnica pronta para ajudar a qualquer momento. Atendimento humano e rápido.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="vantagem-card">
+          <i class="fas fa-shield-haltered vantagem-icon"></i>
+          <h5>Estabilidade</h5>
+          <p class="text-muted">Rede 100% fibra óptica com redundância, garantindo conexão estável sem oscilações.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="vantagem-card">
+          <i class="fas fa-tag vantagem-icon"></i>
+          <h5>Preço Justo</h5>
+          <p class="text-muted">Planos acessíveis sem perder qualidade. O melhor custo-benefício de Londrina.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sobre resumido -->
+<section class="sobre-section py-5">
+  <div class="container py-5">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=600&q=80" 
+             alt="Equipe Vertical Fibra" class="img-fluid rounded-4 shadow-lg"
+             onerror="this.style.display='none'">
+      </div>
+      <div class="col-lg-6">
+        <h2 class="section-title">Quem somos <span>nós</span></h2>
+        <p class="lead">A <strong>Vertical Fibra Provedor de Acesso a Internet LTDA</strong> é uma empresa londrinense focada em oferecer internet de alta qualidade através de fibra óptica.</p>
+        <p>Fundada em 16/08/2025, atuamos com seriedade e compromisso para conectar pessoas e empresas à melhor experiência digital. Nossa razão social é Vertical Fibra Provedor de Acesso A Internet LTDA, CNPJ 62.257.542/0001-00, e estamos localizados no coração de Londrina.</p>
+        <a href="sobre.html" class="btn btn-outline-primary rounded-pill px-4 mt-2">Conheça nossa história <i class="fas fa-arrow-right ms-1"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contato -->
+<section id="contato" class="py-5 bg-white">
+  <div class="container py-5">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Fale com a <span>Vertical Fibra</span></h2>
+      <p class="text-muted lead">Estamos prontos para te atender</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <div class="contato-card">
+          <h4 class="mb-4 fw-bold"><i class="fas fa-phone-alt me-2"></i> Canais de atendimento</h4>
+          <div class="contato-item">
+            <i class="fas fa-phone"></i>
+            <div><strong>Telefone</strong><br><a href="tel:554337712726" class="text-white text-decoration-none">(43) 3771-2726</a></div>
+          </div>
+          <div class="contato-item">
+            <i class="fas fa-envelope"></i>
+            <div><strong>E-mail</strong><br><a href="mailto:contato@verticalfibra.com.br" class="text-white text-decoration-none">contato@verticalfibra.com.br</a></div>
+          </div>
+          <div class="contato-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div><strong>Endereço</strong><br>Rua Mato Grosso, 1435, Sala 02, Centro<br>Londrina - PR, 86010-180</div>
+          </div>
+          <div class="mt-4">
+            <a href="https://wa.me/554337712726?text=Olá!%20Gostaria%20de%20informações%20sobre%20os%20planos%20Vertical%20Fibra." 
+               target="_blank" class="btn-whatsapp-large text-decoration-none">
+              <i class="fab fa-whatsapp fa-lg"></i> Chamar no WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow h-100">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3664.433415458245!2d-51.172345684506!3d-23.320442084803!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94eb4e9c8c1e1b1b%3A0x9b9e9b7e9b9e9b9e!2sRua%20Mato%20Grosso%2C%201435%20-%20Centro%2C%20Londrina%20-%20PR%2C%2086010-180!5e0!3m2!1spt-BR!2sbr!4v1690000000000"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade" title="Localização Vertical Fibra">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4 mb-3">
+        <div class="footer-logo mb-2">
+          <i class="fas fa-broadcast-tower" style="color:#00d4ff;"></i> Vertical<span style="color:#00d4ff;">Fibra</span>
+        </div>
+        <p class="small">Provedor de acesso à internet via fibra óptica. Conectando Londrina com velocidade e estabilidade.</p>
+        <p class="small mb-0">CNPJ: 62.257.542/0001-00</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h6 class="text-uppercase text-white mb-3">Links úteis</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-2"><a href="index.html"><i class="fas fa-chevron-right me-1"></i> Início</a></li>
+          <li class="mb-2"><a href="sobre.html"><i class="fas fa-chevron-right me-1"></i> Sobre a empresa</a></li>
+          <li class="mb-2"><a href="politica-de-privacidade.html"><i class="fas fa-chevron-right me-1"></i> Política de Privacidade</a></li>
+          <li class="mb-2"><a href="termos-de-uso.html"><i class="fas fa-chevron-right me-1"></i> Termos de Uso</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h6 class="text-uppercase text-white mb-3">Contato</h6>
+        <p class="small mb-1"><i class="fas fa-phone me-2"></i> (43) 3771-2726</p>
+        <p class="small mb-1"><i class="fas fa-envelope me-2"></i> contato@verticalfibra.com.br</p>
+        <p class="small"><i class="fas fa-map-marker-alt me-2"></i> Rua Mato Grosso, 1435, Sala 02, Centro, Londrina/PR</p>
+      </div>
+    </div>
+    <hr class="border-secondary my-4">
+    <div class="text-center small">
+      <span>© 2025 Vertical Fibra Provedor de Acesso A Internet LTDA. Todos os direitos reservados.</span>
+      <span class="ms-3">Inscrição Estadual PR: 91171201-60</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  window.addEventListener('scroll', () => {
+    const navbar = document.getElementById('mainNavbar');
+    if (window.scrollY > 20) navbar.classList.add('scrolled');
+    else navbar.classList.remove('scrolled');
+  });
+</script>
+</body>
+</html>
